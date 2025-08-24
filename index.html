@@ -1,0 +1,683 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Église moderne - Rejoignez notre communauté spirituelle. Découvrez nos sermons, événements et ministères.">
+    <meta name="keywords" content="église, communauté, sermons, événements, ministères, spiritualité">
+    <meta name="author" content="Église Moderne">
+    <title>Église Moderne - Bienvenue dans notre communauté</title>
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Source+Sans+Pro:wght@300;400;600&display=swap" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light fixed-top bg-white shadow-sm">
+        <div class="container">
+            <a class="navbar-brand" href="#home">
+                <i class="fas fa-cross text-primary me-2"></i>
+                <span class="fw-bold">Église Moderne</span>
+            </a>
+            
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#home">Accueil</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">À propos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#sermons">Sermons</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#events">Événements</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#ministries">Ministères</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#donate">Dons</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#blog">Blog</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="hero-overlay">
+            <div class="container">
+                <div class="row min-vh-100 align-items-center">
+                    <div class="col-lg-8 col-md-10 mx-auto text-center text-white">
+                        <h1 class="display-3 fw-bold mb-4">Bienvenue dans notre communauté</h1>
+                        <p class="lead mb-5">Rejoignez-nous pour partager la foi, l'espoir et l'amour dans un environnement accueillant et bienveillant.</p>
+                        <div class="d-flex flex-column flex-sm-row justify-content-center gap-3">
+                            <a href="#about" class="btn btn-primary btn-lg px-5 py-3">
+                                <i class="fas fa-info-circle me-2"></i>Découvrir notre église
+                            </a>
+                            <a href="#events" class="btn btn-outline-light btn-lg px-5 py-3">
+                                <i class="fas fa-calendar me-2"></i>Nos événements
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-6 mb-5">
+                    <h2 class="section-title mb-4">À propos de notre église</h2>
+                    <p class="lead text-muted">Notre église est un lieu de rencontre, de partage et de croissance spirituelle pour tous.</p>
+                    <p>Fondée en 1995, notre communauté s'est engagée à servir Dieu et notre prochain avec amour et compassion. Nous croyons en la puissance de la foi pour transformer des vies et construire une société plus juste et bienveillante.</p>
+                    <div class="row mt-4">
+                        <div class="col-6">
+                            <div class="d-flex align-items-center mb-3">
+                                <i class="fas fa-users text-primary me-3 fs-4"></i>
+                                <div>
+                                    <h5 class="mb-0">500+</h5>
+                                    <small class="text-muted">Membres actifs</small>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-6">
+                            <div class="d-flex align-items-center mb-3">
+                                <i class="fas fa-heart text-primary me-3 fs-4"></i>
+                                <div>
+                                    <h5 class="mb-0">25+</h5>
+                                    <small class="text-muted">Années de service</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="about-image">
+                        <img src="https://images.unsplash.com/photo-1542810634-71277d95dcbb?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Notre église" class="img-fluid rounded shadow">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sermons Section -->
+    <section id="sermons" class="py-5 bg-light">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-title">Nos sermons récents</h2>
+                <p class="lead text-muted">Écoutez et regardez nos messages inspirants</p>
+            </div>
+            
+            <div class="row">
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="card sermon-card h-100">
+                        <div class="card-body">
+                            <div class="sermon-date text-muted mb-2">
+                                <i class="fas fa-calendar me-2"></i>15 Janvier 2024
+                            </div>
+                            <h5 class="card-title">L'amour de Dieu</h5>
+                            <p class="card-text">Découvrez la profondeur de l'amour de Dieu et comment il transforme nos vies quotidiennes.</p>
+                            <div class="d-flex gap-2">
+                                <button class="btn btn-sm btn-primary">
+                                    <i class="fas fa-play me-1"></i>Écouter
+                                </button>
+                                <button class="btn btn-sm btn-outline-primary">
+                                    <i class="fas fa-video me-1"></i>Regarder
+                                </button>
+                                <button class="btn btn-sm btn-outline-secondary">
+                                    <i class="fas fa-file-text me-1"></i>Transcription
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="card sermon-card h-100">
+                        <div class="card-body">
+                            <div class="sermon-date text-muted mb-2">
+                                <i class="fas fa-calendar me-2"></i>8 Janvier 2024
+                            </div>
+                            <h5 class="card-title">La foi en action</h5>
+                            <p class="card-text">Comment mettre notre foi en pratique dans un monde qui en a tant besoin.</p>
+                            <div class="d-flex gap-2">
+                                <button class="btn btn-sm btn-primary">
+                                    <i class="fas fa-play me-1"></i>Écouter
+                                </button>
+                                <button class="btn btn-sm btn-outline-primary">
+                                    <i class="fas fa-video me-1"></i>Regarder
+                                </button>
+                                <button class="btn btn-sm btn-outline-secondary">
+                                    <i class="fas fa-file-text me-1"></i>Transcription
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="card sermon-card h-100">
+                        <div class="card-body">
+                            <div class="sermon-date text-muted mb-2">
+                                <i class="fas fa-calendar me-2"></i>1 Janvier 2024
+                            </div>
+                            <h5 class="card-title">Nouvelle année, nouvelles opportunités</h5>
+                            <p class="card-text">Commencer l'année avec espoir et détermination grâce à la grâce de Dieu.</p>
+                            <div class="d-flex gap-2">
+                                <button class="btn btn-sm btn-primary">
+                                    <i class="fas fa-play me-1"></i>Écouter
+                                </button>
+                                <button class="btn btn-sm btn-outline-primary">
+                                    <i class="fas fa-video me-1"></i>Regarder
+                                </button>
+                                <button class="btn btn-sm btn-outline-secondary">
+                                    <i class="fas fa-file-text me-1"></i>Transcription
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-4">
+                <a href="#" class="btn btn-outline-primary">Voir tous les sermons</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Events Section -->
+    <section id="events" class="py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-title">Événements à venir</h2>
+                <p class="lead text-muted">Rejoignez-nous pour ces moments de partage et de célébration</p>
+            </div>
+            
+            <div class="row">
+                <div class="col-lg-8 mx-auto">
+                    <div class="event-calendar">
+                        <div class="card mb-4">
+                            <div class="card-body">
+                                <div class="row align-items-center">
+                                    <div class="col-md-3 text-center">
+                                        <div class="event-date">
+                                            <div class="event-day">25</div>
+                                            <div class="event-month">Jan</div>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <h5 class="card-title">Célébration de la communauté</h5>
+                                        <p class="card-text text-muted">
+                                            <i class="fas fa-clock me-2"></i>18:00 - 20:00<br>
+                                            <i class="fas fa-map-marker-alt me-2"></i>Salle principale
+                                        </p>
+                                    </div>
+                                    <div class="col-md-3 text-end">
+                                        <button class="btn btn-primary">S'inscrire</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="card mb-4">
+                            <div class="card-body">
+                                <div class="row align-items-center">
+                                    <div class="col-md-3 text-center">
+                                        <div class="event-date">
+                                            <div class="event-day">30</div>
+                                            <div class="event-month">Jan</div>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <h5 class="card-title">Groupe de prière</h5>
+                                        <p class="card-text text-muted">
+                                            <i class="fas fa-clock me-2"></i>19:00 - 20:30<br>
+                                            <i class="fas fa-map-marker-alt me-2"></i>Salle de prière
+                                        </p>
+                                    </div>
+                                    <div class="col-md-3 text-end">
+                                        <button class="btn btn-primary">S'inscrire</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="card mb-4">
+                            <div class="card-body">
+                                <div class="row align-items-center">
+                                    <div class="col-md-3 text-center">
+                                        <div class="event-date">
+                                            <div class="event-day">5</div>
+                                            <div class="event-month">Fév</div>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <h5 class="card-title">Cours biblique pour jeunes</h5>
+                                        <p class="card-text text-muted">
+                                            <i class="fas fa-clock me-2"></i>14:00 - 16:00<br>
+                                            <i class="fas fa-map-marker-alt me-2"></i>Salle des jeunes
+                                        </p>
+                                    </div>
+                                    <div class="col-md-3 text-end">
+                                        <button class="btn btn-primary">S'inscrire</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ministries Section -->
+    <section id="ministries" class="py-5 bg-light">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-title">Nos ministères</h2>
+                <p class="lead text-muted">Découvrez les différentes façons de servir et de grandir ensemble</p>
+            </div>
+            
+            <div class="row">
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="ministry-card text-center p-4 h-100">
+                        <div class="ministry-icon mb-3">
+                            <i class="fas fa-music fa-3x text-primary"></i>
+                        </div>
+                        <h5>Ministère de la musique</h5>
+                        <p class="text-muted">Louange et adoration à travers la musique et les arts créatifs.</p>
+                        <a href="#" class="btn btn-outline-primary btn-sm">En savoir plus</a>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="ministry-card text-center p-4 h-100">
+                        <div class="ministry-icon mb-3">
+                            <i class="fas fa-hands-helping fa-3x text-primary"></i>
+                        </div>
+                        <h5>Ministère social</h5>
+                        <p class="text-muted">Aide aux plus démunis et service communautaire.</p>
+                        <a href="#" class="btn btn-outline-primary btn-sm">En savoir plus</a>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="ministry-card text-center p-4 h-100">
+                        <div class="ministry-icon mb-3">
+                            <i class="fas fa-graduation-cap fa-3x text-primary"></i>
+                        </div>
+                        <h5>École du dimanche</h5>
+                        <p class="text-muted">Formation spirituelle pour tous les âges.</p>
+                        <a href="#" class="btn btn-outline-primary btn-sm">En savoir plus</a>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="ministry-card text-center p-4 h-100">
+                        <div class="ministry-icon mb-3">
+                            <i class="fas fa-users fa-3x text-primary"></i>
+                        </div>
+                        <h5>Ministère des jeunes</h5>
+                        <p class="text-muted">Accompagnement et formation des jeunes dans leur foi.</p>
+                        <a href="#" class="btn btn-outline-primary btn-sm">En savoir plus</a>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="ministry-card text-center p-4 h-100">
+                        <div class="ministry-icon mb-3">
+                            <i class="fas fa-pray fa-3x text-primary"></i>
+                        </div>
+                        <h5>Ministère de prière</h5>
+                        <p class="text-muted">Intercession et soutien spirituel pour la communauté.</p>
+                        <a href="#" class="btn btn-outline-primary btn-sm">En savoir plus</a>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="ministry-card text-center p-4 h-100">
+                        <div class="ministry-icon mb-3">
+                            <i class="fas fa-globe fa-3x text-primary"></i>
+                        </div>
+                        <h5>Missions</h5>
+                        <p class="text-muted">Évangélisation et service missionnaire local et international.</p>
+                        <a href="#" class="btn btn-outline-primary btn-sm">En savoir plus</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Donate Section -->
+    <section id="donate" class="py-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-5">
+                    <h2 class="section-title mb-4">Soutenez notre mission</h2>
+                    <p class="lead text-muted">Vos dons nous permettent de continuer notre mission et de servir notre communauté.</p>
+                    <p>Chaque don, peu importe sa taille, contribue à soutenir nos programmes, nos ministères et nos projets communautaires. Votre générosité fait une réelle différence.</p>
+                    
+                    <div class="donation-stats mt-4">
+                        <div class="row">
+                            <div class="col-6">
+                                <div class="stat-item text-center">
+                                    <h4 class="text-primary mb-1">85%</h4>
+                                    <small class="text-muted">Objectif atteint</small>
+                                </div>
+                            </div>
+                            <div class="col-6">
+                                <div class="stat-item text-center">
+                                    <h4 class="text-primary mb-1">€15,000</h4>
+                                    <small class="text-muted">Collecté ce mois</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-6">
+                    <div class="card donation-card">
+                        <div class="card-body p-4">
+                            <h5 class="card-title mb-4">Faire un don sécurisé</h5>
+                            
+                            <form class="donation-form">
+                                <div class="mb-3">
+                                    <label class="form-label">Montant du don</label>
+                                    <div class="row">
+                                        <div class="col-4">
+                                            <button type="button" class="btn btn-outline-primary w-100 donation-amount" data-amount="10">€10</button>
+                                        </div>
+                                        <div class="col-4">
+                                            <button type="button" class="btn btn-outline-primary w-100 donation-amount" data-amount="25">€25</button>
+                                        </div>
+                                        <div class="col-4">
+                                            <button type="button" class="btn btn-outline-primary w-100 donation-amount" data-amount="50">€50</button>
+                                        </div>
+                                    </div>
+                                    <div class="mt-2">
+                                        <input type="number" class="form-control" placeholder="Montant personnalisé" min="1">
+                                    </div>
+                                </div>
+                                
+                                <div class="mb-3">
+                                    <label class="form-label">Fréquence</label>
+                                    <select class="form-select">
+                                        <option>Don unique</option>
+                                        <option>Don mensuel</option>
+                                        <option>Don trimestriel</option>
+                                    </select>
+                                </div>
+                                
+                                <div class="mb-3">
+                                    <label class="form-label">Destinataire</label>
+                                    <select class="form-select">
+                                        <option>Général</option>
+                                        <option>Ministère des jeunes</option>
+                                        <option>Missions</option>
+                                        <option>Bâtiment</option>
+                                    </select>
+                                </div>
+                                
+                                <button type="submit" class="btn btn-primary w-100">
+                                    <i class="fas fa-lock me-2"></i>Donner en toute sécurité
+                                </button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Section -->
+    <section id="blog" class="py-5 bg-light">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-title">Blog et actualités</h2>
+                <p class="lead text-muted">Découvrez nos articles, témoignages et actualités</p>
+            </div>
+            
+            <div class="row">
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <article class="card blog-card h-100">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" class="card-img-top" alt="Témoignage">
+                        <div class="card-body">
+                            <div class="blog-meta text-muted mb-2">
+                                <small><i class="fas fa-calendar me-1"></i>20 Janvier 2024</small>
+                                <small class="ms-3"><i class="fas fa-user me-1"></i>Par Jean Dupont</small>
+                            </div>
+                            <h5 class="card-title">Un témoignage de transformation</h5>
+                            <p class="card-text">Découvrez comment la foi a transformé la vie de Marie et de sa famille...</p>
+                            <a href="#" class="btn btn-link p-0">Lire la suite →</a>
+                        </div>
+                    </article>
+                </div>
+                
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <article class="card blog-card h-100">
+                        <img src="https://images.unsplash.com/photo-1517486808906-6ca8b3f04846?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" class="card-img-top" alt="Événement">
+                        <div class="card-body">
+                            <div class="blog-meta text-muted mb-2">
+                                <small><i class="fas fa-calendar me-1"></i>18 Janvier 2024</small>
+                                <small class="ms-3"><i class="fas fa-user me-1"></i>Par l'équipe</small>
+                            </div>
+                            <h5 class="card-title">Retour sur notre événement de Noël</h5>
+                            <p class="card-text">Un moment magique de partage et de célébration avec toute notre communauté...</p>
+                            <a href="#" class="btn btn-link p-0">Lire la suite →</a>
+                        </div>
+                    </article>
+                </div>
+                
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <article class="card blog-card h-100">
+                        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" class="card-img-top" alt="Ministère">
+                        <div class="card-body">
+                            <div class="blog-meta text-muted mb-2">
+                                <small><i class="fas fa-calendar me-1"></i>15 Janvier 2024</small>
+                                <small class="ms-3"><i class="fas fa-user me-1"></i>Par Sarah Martin</small>
+                            </div>
+                            <h5 class="card-title">L'importance du ministère des jeunes</h5>
+                            <p class="card-text">Comment nous accompagnons les jeunes dans leur parcours de foi...</p>
+                            <a href="#" class="btn btn-link p-0">Lire la suite →</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+            
+            <div class="text-center mt-4">
+                <a href="#" class="btn btn-outline-primary">Voir tous les articles</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-title">Contactez-nous</h2>
+                <p class="lead text-muted">Nous serions ravis d'entendre de vos nouvelles</p>
+            </div>
+            
+            <div class="row">
+                <div class="col-lg-8 mx-auto">
+                    <div class="row">
+                        <div class="col-lg-6 mb-4">
+                            <div class="contact-info">
+                                <h5 class="mb-4">Informations de contact</h5>
+                                
+                                <div class="contact-item mb-3">
+                                    <div class="d-flex align-items-center">
+                                        <i class="fas fa-map-marker-alt text-primary me-3"></i>
+                                        <div>
+                                            <strong>Adresse</strong><br>
+                                            <span class="text-muted">123 Rue de la Paix<br>75001 Paris, France</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="contact-item mb-3">
+                                    <div class="d-flex align-items-center">
+                                        <i class="fas fa-phone text-primary me-3"></i>
+                                        <div>
+                                            <strong>Téléphone</strong><br>
+                                            <span class="text-muted">+33 1 23 45 67 89</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="contact-item mb-3">
+                                    <div class="d-flex align-items-center">
+                                        <i class="fas fa-envelope text-primary me-3"></i>
+                                        <div>
+                                            <strong>Email</strong><br>
+                                            <span class="text-muted">contact@eglisemoderne.fr</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="contact-item mb-3">
+                                    <div class="d-flex align-items-center">
+                                        <i class="fas fa-clock text-primary me-3"></i>
+                                        <div>
+                                            <strong>Horaires</strong><br>
+                                            <span class="text-muted">Dimanche: 9h00 - 12h00<br>Mercredi: 19h00 - 21h00</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="col-lg-6">
+                            <form class="contact-form">
+                                <div class="mb-3">
+                                    <label class="form-label">Nom complet</label>
+                                    <input type="text" class="form-control" required>
+                                </div>
+                                
+                                <div class="mb-3">
+                                    <label class="form-label">Email</label>
+                                    <input type="email" class="form-control" required>
+                                </div>
+                                
+                                <div class="mb-3">
+                                    <label class="form-label">Sujet</label>
+                                    <select class="form-select">
+                                        <option>Question générale</option>
+                                        <option>Demande de prière</option>
+                                        <option>Inscription à un événement</option>
+                                        <option>Autre</option>
+                                    </select>
+                                </div>
+                                
+                                <div class="mb-3">
+                                    <label class="form-label">Message</label>
+                                    <textarea class="form-control" rows="5" required></textarea>
+                                </div>
+                                
+                                <button type="submit" class="btn btn-primary w-100">
+                                    <i class="fas fa-paper-plane me-2"></i>Envoyer le message
+                                </button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Map -->
+            <div class="row mt-5">
+                <div class="col-12">
+                    <div class="map-container">
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2624.9916256937595!2d2.3522219!3d48.856614!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNDjCsDUxJzIzLjgiTiAywrAyMScwOC4wIkU!5e0!3m2!1sfr!2sfr!4v1234567890"
+                            width="100%" 
+                            height="400" 
+                            style="border:0;" 
+                            allowfullscreen="" 
+                            loading="lazy">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <h5 class="mb-3">
+                        <i class="fas fa-cross text-primary me-2"></i>
+                        Église Moderne
+                    </h5>
+                    <p class="text-muted">Une communauté accueillante où chacun peut grandir dans sa foi et servir Dieu avec amour.</p>
+                    <div class="social-links">
+                        <a href="#" class="text-white me-3"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="text-white me-3"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="text-white me-3"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="text-white me-3"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h6 class="mb-3">Navigation</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="#home" class="text-muted text-decoration-none">Accueil</a></li>
+                        <li><a href="#about" class="text-muted text-decoration-none">À propos</a></li>
+                        <li><a href="#sermons" class="text-muted text-decoration-none">Sermons</a></li>
+                        <li><a href="#events" class="text-muted text-decoration-none">Événements</a></li>
+                        <li><a href="#ministries" class="text-muted text-decoration-none">Ministères</a></li>
+                    </ul>
+                </div>
+                
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h6 class="mb-3">Services</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="#donate" class="text-muted text-decoration-none">Dons</a></li>
+                        <li><a href="#blog" class="text-muted text-decoration-none">Blog</a></li>
+                        <li><a href="#contact" class="text-muted text-decoration-none">Contact</a></li>
+                        <li><a href="#" class="text-muted text-decoration-none">Prière</a></li>
+                        <li><a href="#" class="text-muted text-decoration-none">Ressources</a></li>
+                    </ul>
+                </div>
+                
+                <div class="col-lg-4 mb-4">
+                    <h6 class="mb-3">Newsletter</h6>
+                    <p class="text-muted">Restez informé de nos actualités et événements.</p>
+                    <form class="newsletter-form">
+                        <div class="input-group">
+                            <input type="email" class="form-control" placeholder="Votre email">
+                            <button class="btn btn-primary" type="submit">
+                                <i class="fas fa-paper-plane"></i>
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+            
+            <hr class="my-4">
+            
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <p class="mb-0 text-muted">&copy; 2024 Église Moderne. Tous droits réservés.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <a href="#" class="text-muted text-decoration-none me-3">Mentions légales</a>
+                    <a href="#" class="text-muted text-decoration-none me-3">Politique de confidentialité</a>
+                    <a href="#" class="text-muted text-decoration-none">Conditions d'utilisation</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="js/script.js"></script>
+</body>
+</html>
